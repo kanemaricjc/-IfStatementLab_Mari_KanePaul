@@ -64,8 +64,8 @@ public class IfStatementLab {
                 
                     double area=Math.PI * Math.pow(radius,2); //kani kay gigamit nako ang given sa worksheet which is pi times radius^2
                     double circumference=2*Math.PI*radius; //same pud diri 2 times pi times radius
-                System.out.println("The area is " + area);
-                System.out.println("The circumference is " + circumference);
+                System.out.println("The area is " + area + ".");
+                System.out.println("The circumference is " + circumference + ".");
                 
                     if (radius<=0) {
                         System.out.println("Invalid radius.");
@@ -84,3 +84,4 @@ public class IfStatementLab {
     }
     
 }
+
